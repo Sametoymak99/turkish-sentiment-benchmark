@@ -1,0 +1,11 @@
+.venv/
+node_modules/
+.codex-build/
+tmp/
+__pycache__/
+*.pyc
+deliverables/
+outputs/trainer_tmp/
+scripts/build_report.py
+scripts/build_pdf_from_docx.py
+scripts/build_presentation.mjs

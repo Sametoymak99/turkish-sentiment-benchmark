@@ -1,0 +1,4 @@
+model,model_id,accuracy,precision_macro,recall_macro,macro_f1,train_minutes,parameters,train_examples,validation_examples,test_examples
+BERTurk,dbmdz/bert-base-turkish-cased,0.8525,0.852508812720318,0.8525,0.8524990781192382,10.714638661666928,110618882,2000,400,400
+XLM-RoBERTa,FacebookAI/xlm-roberta-base,0.8325,0.833174678724417,0.8325,0.8324151601748385,17.778366146666425,278045186,2000,400,400
+DistilBERTurk,dbmdz/distilbert-base-turkish-cased,0.765,0.7702978376172991,0.7649999999999999,0.7638428298663451,5.5238177400004735,68090114,2000,400,400
