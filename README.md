@@ -1,5 +1,7 @@
 # Türkçe Ürün Yorumlarında Duygu Analizi: Transformer Benchmark
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sametoymak99/turkish-sentiment-benchmark/blob/main/notebooks/duygu_analizi_model_karsilastirma.ipynb)
+
 Türkçe e-ticaret ürün yorumlarında ikili duygu sınıflandırması (`olumlu` / `olumsuz`) için Türkçe odaklı, damıtılmış ve çok dilli önceden eğitilmiş transformer encoder modellerini (**BERTurk**, **DistilBERTurk**, **XLM-RoBERTa**) veri sızıntısından arındırılmış ortak bir deney düzeneğinde karşılaştıran açık kaynaklı çalışma.
 
 ## Öne Çıkanlar
